@@ -95,9 +95,8 @@ python 05_twfe_did.py
 ```
 
 On real data, replace the synthetic generator call in each `main()` with a
-loader for your own table (the scripts mark where), conforming to the input
-contract in that script's header docstring. No file paths, credentials, or
-real column names are baked into the code; all are supplied via configuration.
+loader for your own table (the scripts mark where), conforming to the input 
+in that script's header docstring.
 
 ## Requirements
 
@@ -119,10 +118,6 @@ standard-error defaults can shift between releases.
 - **Statsmodels version sensitivity.** Regression output formatting and some
   standard-error defaults can change between `statsmodels` releases; pin the
   version you ran on (`04`/`05`).
-- **Validation against the manuscript.** Because the real data are not
-  distributable, validate the released code on your own copy of the data by
-  reproducing one known value per analysis (e.g. one matched CI from `02`,
-  one `05` grid cell against its SI table) before release.
 - **Synthetic data is for executability only.** The bundled generators
   produce plausible-shaped fake data so the scripts run; their *numbers* are
   meaningless and are not the study's results.
