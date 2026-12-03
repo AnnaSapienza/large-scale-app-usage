@@ -1,0 +1,21 @@
+# ---------------------------------------------------------------------------
+# Python dependencies for the analysis code release.
+#
+# Pinned to the versions the analysis was run on. The code targets
+# Python 3.8 (it avoids 3.10+ type-hint syntax); it also runs on newer 3.x.
+#
+# Environment of record:
+#   Python 3.8.19
+#   Spark 3.0.0   (for 01_metrics.py, 02_matching.py)
+#   numpy 1.24.3, pandas 2.0.3, statsmodels 0.14.0   (for 03, 04, 05)
+# ---------------------------------------------------------------------------
+
+# --- Spark stage: 01_metrics.py, 02_matching.py ---------------------------
+# Spark is environment-bound. This pin matches the cluster the analysis ran
+# on; align it with your own cluster's Spark version if different.
+pyspark==3.0.0
+
+# --- Pandas / statsmodels stage: 03, 04, 05 -------------------------------
+numpy==1.24.3
+pandas==2.0.3
+statsmodels==0.14.0   # regression output / SE defaults are version-sensitive
